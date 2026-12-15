@@ -22,4 +22,4 @@ jobs:
       - name: Clonar el repositorio
         uses: actions/checkout@v7
       - name: Correr mi archivo
-        run: pyhton hola-mundo.py
+        run: pyhton3 hola-mundo.py
